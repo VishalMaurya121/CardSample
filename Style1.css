@@ -1,0 +1,165 @@
+*{
+   margin-left: 0%;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    height: 100%;
+    width: 100%;
+}
+
+a{
+   
+    text-decoration: none;
+}
+
+.container{
+    max-width: 95vw;
+    padding: 2rem 1rem;
+    margin: auto;
+}
+.header_container{
+    margin-bottom: 2.8rem ;
+}
+
+.header_title{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    line-height: 1rem;
+    font-weight: 700;
+
+}
+.header_desc{
+    max-width:550px ;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.main_container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    padding: 2rem;
+    margin-top: 2.8rem;
+
+}
+.card_container{
+
+    display: flex;
+    flex-direction: column;
+    border: 1px solid;
+    border-radius: 5px;
+
+}
+
+.card_image_container{
+    position: relative;
+    overflow: hidden;
+    height: 14rem;
+
+}
+
+.card_image{
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    height: 100%;
+    width: 100%;
+}
+
+.card_title_container{
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+.card_container:hover .card_image{
+    transform: scale(1.05);
+    transition-duration: 200ms;
+}
+
+.card_title{
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.card_title_anchor:hover .card_title{
+    color: #f21f88;
+
+}
+.card_desc{
+    color: rgb(10, 87, 87);
+    font-size: 1rem;
+
+}
+.card_footer_container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+.author_container{
+    display: flex;
+    align-items: center;
+}
+
+.author_avatar_container {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 1px solid black;
+    overflow: hidden;
+    background-color: #ddd7d7;
+}
+
+.author_info_container{
+    display:flex;
+    flex-direction: column;
+
+}
+
+.author_name{
+    color: #7e27b9;
+}
+
+.author_date{
+    color: #6c6c6c;
+    font-size: 0.8rem;
+}
+
+.card_tag_container{
+    font-size: 2rem;
+    border: 1px solid black;
+    border-radius: 2px;
+    line-height: 1.3rem;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
